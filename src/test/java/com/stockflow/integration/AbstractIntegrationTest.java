@@ -16,7 +16,6 @@ import org.testcontainers.mysql.MySQLContainer;
 @SpringBootTest
 @AutoConfigureMockMvc
 public abstract class AbstractIntegrationTest {
-
     static MySQLContainer mysql = new MySQLContainer("mysql:8.4");
 
     static {

@@ -3,7 +3,6 @@ package com.stockflow.common;
 import org.springframework.security.oauth2.jwt.Jwt;
 
 public final class CurrentUser {
-
     private CurrentUser() {
     }
 

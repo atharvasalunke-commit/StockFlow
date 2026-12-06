@@ -15,7 +15,6 @@ import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.request.MockMvcRequestBuilders;
 
 class OrganizationSecurityTest extends AbstractIntegrationTest {
-
     @Autowired
     MembershipRepository membershipRepository;
     TestUser owner;

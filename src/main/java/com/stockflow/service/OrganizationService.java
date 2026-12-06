@@ -27,7 +27,6 @@ import org.springframework.transaction.annotation.Transactional;
 
 @Service
 public class OrganizationService {
-
     private final OrganizationRepository organizationRepository;
     private final MembershipRepository membershipRepository;
     private final UserRepository userRepository;
@@ -110,8 +109,7 @@ public class OrganizationService {
             throw new ConflictException("User is already a member of this organization");
         }
         try {
-            Membership saved = membershipRepository.saveAndFlush(
-                    new Membership(organizationId, target.getId(), request.role()));
+            Membership saved = membershipRepository.saveAndFlush(new Membership(organizationId, target.getId(), request.role()));
             return MemberResponse.of(target, saved);
         } catch (DataIntegrityViolationException e) {
             throw new ConflictException("User is already a member of this organization");

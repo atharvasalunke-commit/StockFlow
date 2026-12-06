@@ -1,4 +1,4 @@
-package com.stockflow.auth;
+package com.stockflow.common;
 
 public class EmailAlreadyUsedException extends RuntimeException {
     public EmailAlreadyUsedException() {

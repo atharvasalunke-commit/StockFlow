@@ -13,7 +13,6 @@ import java.time.Instant;
 @Entity
 @Table(name = "organizations")
 public class Organization {
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;

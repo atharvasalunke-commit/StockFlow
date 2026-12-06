@@ -1,4 +1,4 @@
-package com.stockflow.auth;
+package com.stockflow.service;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
@@ -9,8 +9,8 @@ import static org.mockito.Mockito.when;
 
 import java.util.Optional;
 
-import com.stockflow.service.AuthService;
-import com.stockflow.service.TokenService;
+import com.stockflow.common.EmailAlreadyUsedException;
+import com.stockflow.common.InvalidCredentialsException;
 import com.stockflow.dto.LoginRequest;
 import com.stockflow.dto.RegisterRequest;
 import com.stockflow.dto.TokenResponse;
@@ -28,7 +28,6 @@ import org.springframework.test.util.ReflectionTestUtils;
 
 @ExtendWith(MockitoExtension.class)
 class AuthServiceTest {
-
     @Mock
     UserRepository userRepository;
     @Mock

@@ -18,7 +18,6 @@ import org.mockito.junit.jupiter.MockitoExtension;
 
 @ExtendWith(MockitoExtension.class)
 class OrganizationAccessServiceTest {
-
     @Mock MembershipRepository membershipRepository;
     @InjectMocks OrganizationAccessService access;
 

@@ -2,8 +2,8 @@ package com.stockflow.service;
 
 import java.util.Locale;
 
-import com.stockflow.auth.EmailAlreadyUsedException;
-import com.stockflow.auth.InvalidCredentialsException;
+import com.stockflow.common.EmailAlreadyUsedException;
+import com.stockflow.common.InvalidCredentialsException;
 import com.stockflow.dto.LoginRequest;
 import com.stockflow.dto.RegisterRequest;
 import com.stockflow.dto.TokenResponse;
@@ -17,7 +17,6 @@ import org.springframework.transaction.annotation.Transactional;
 
 @Service
 public class AuthService {
-
     private final UserRepository userRepository;
     private final PasswordEncoder passwordEncoder;
     private final TokenService tokenService;

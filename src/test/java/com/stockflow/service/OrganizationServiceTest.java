@@ -32,7 +32,6 @@ import org.springframework.test.util.ReflectionTestUtils;
 
 @ExtendWith(MockitoExtension.class)
 class OrganizationServiceTest {
-
     @Mock OrganizationRepository organizationRepository;
     @Mock MembershipRepository membershipRepository;
     @Mock UserRepository userRepository;
